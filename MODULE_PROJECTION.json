@@ -1,0 +1,326 @@
+[
+  {
+    "module": "ClockworkMarkedWeightJoin.lean",
+    "legacy_sha256": "bca0a4d51860e93d4547857010b5e8bb28154c73f14dd9dd3d6265e0ffc6e54b",
+    "module_sha256": "3921bdbf1b77166467dbb5aa3b75eb4b820dd4bd3ff6b1d161bbbda9ad50307b"
+  },
+  {
+    "module": "Verify.lean",
+    "legacy_sha256": "c582f095b3901c5f3ebf5ac1373515c19a7e6cd2d9731b6e10d810aca65ac8a8",
+    "module_sha256": "1839bf60fc54af2442d1d4ee01d2387b61038aa0b68878b4848952b7febaae19"
+  },
+  {
+    "module": "ClockworkDoob.lean",
+    "legacy_sha256": "ed88e8016e44d07af8fa46a3cfb8456250eaeb4b393fecb658a17e5f5f185e3c",
+    "module_sha256": "eab1096a5165118e7dcc885ef989c613da8809cca534819ec730123474c17a03",
+    "proof_only_module_repair": "Explicit finite-sum function, index universe and arguments; theorem statements unchanged."
+  },
+  {
+    "module": "ClockworkPosteriorLiteralBound.lean",
+    "legacy_sha256": "571abfa28315075a6518c711df55713760c5558d335fecbec791c127d7f739b6",
+    "module_sha256": "54698b489229a34fa3fae8cc21a34c0418d7c5a13b55a9374fb4472de78d56bf"
+  },
+  {
+    "module": "ClockworkExactUpper.lean",
+    "legacy_sha256": "b6476b42a69ceebc78011233889381c1a877a284178fced91c768c6d881c7b01",
+    "module_sha256": "800c92303d4fd7f4b7d911537b5100b5b07a9bef448d437af4b9fac3d8edaca5",
+    "pre_comparator_repair_module_sha256": "4131efd8915d237d547a6f4727f6221301f1c514e147355e65167c8726e34c47",
+    "comparator_repair": "Existing definitions relocated into ClockworkStatement.lean; theorem statements and proof bodies unchanged."
+  },
+  {
+    "module": "ClockworkArcRow.lean",
+    "legacy_sha256": "10b92579136cb1a36bf23563ac012ba4183c26b46bc1528136307c911c75d313",
+    "module_sha256": "1f903ef167488f0336a1fbc3db9f32db70ae7c8b1ed3b8ae1dd048ced0a5c433"
+  },
+  {
+    "module": "ClockworkShell.lean",
+    "legacy_sha256": "668f97f0122eeb8023434222d596459d0bbf0e1b89532fff09879016d14ddcde",
+    "module_sha256": "f1cb7140a020cb2f5b40de502171fc34329eb84591860fd374474f33fb1acf6a"
+  },
+  {
+    "module": "ClockworkPhysical.lean",
+    "legacy_sha256": "e6a4121b5fa09d58cd2a8fbb38adb6eb1e00fefa87bb43723904c7b41f0c4628",
+    "module_sha256": "bf046e9b3c2f1413d951e3118eec636d382507493a15c87bc41a02fe276d91d6",
+    "pre_comparator_repair_module_sha256": "94665b468d7273a879c250e7c784eaf9e4b2aed12205d30bd1d76c7c15dcffdb",
+    "comparator_repair": "Existing definitions relocated into ClockworkStatement.lean; theorem statements and proof bodies unchanged."
+  },
+  {
+    "module": "ClockworkLiteralRawGap.lean",
+    "legacy_sha256": "202f402d3ab385f95011b26e9eb9fc0e1be1436ecfbc5303497c83bf1eebe834",
+    "module_sha256": "f755b8776e15c87b4388ab027b2186d1c2a1c78a2a0a624973b35b9f031fbfc2"
+  },
+  {
+    "module": "ClockworkCutRank.lean",
+    "legacy_sha256": "58a9eb6d130347794a6b54c870667384031cf0934cc0de5e3550ee2fa5dc6f7c",
+    "module_sha256": "31dc87d64db7f4f7be83947e7feef0efab16982260d57d113b78f9c8181ee11a",
+    "pre_comparator_repair_module_sha256": "419650818a8d1b0b0ad3fb442b2eea2a719d38134aa666f9c419d2266ae31df8",
+    "comparator_repair": "Existing definitions relocated into ClockworkStatement.lean; theorem statements and proof bodies unchanged."
+  },
+  {
+    "module": "ClockworkHeadlinePhysical.lean",
+    "legacy_sha256": "27188da8a1f5a4167db65244d5c999fc9eb20fd80e74bb5949fb2c49567d4287",
+    "module_sha256": "bd04b08915d110b7c9e25eead25900ae2afbe8eef2e69917cb9f03eba6fecb47",
+    "pre_comparator_repair_module_sha256": "72cb2c86cff41e40bbf21391b88159d1ccdc90ab80b1e7ac17ed1af1e4c74e4a",
+    "comparator_repair": "Existing definitions relocated into ClockworkStatement.lean; theorem statements and proof bodies unchanged."
+  },
+  {
+    "module": "ClockworkPosteriorObservable.lean",
+    "legacy_sha256": "593f60cf31fa4305f950b79a4da4290c0980a9823ffd96e3642795e9e560bb18",
+    "module_sha256": "827ff822aaa558959ed83f876617fbfd267992d854774366b421c945bf0a89c4"
+  },
+  {
+    "module": "ClockworkGroupedAffinity.lean",
+    "legacy_sha256": "ea7815692f5dd3e126be0dc4ad8f883e98f8b4aaa2fae90dc11f2286f1ae7835",
+    "module_sha256": "5dfdf05dd1d35a751fff5db192716a8f688351a9bd68b6202440ff95f3cc01a8"
+  },
+  {
+    "module": "ClockworkRankLower.lean",
+    "legacy_sha256": "50cead868a86ee874699d912cf5b6aeb534c3fa687fff80ac8a8844e854c0d73",
+    "module_sha256": "f62b3b7dc8207d89d65ce71038f301ca1a575eedd1997fd4ee274c37825da0b1"
+  },
+  {
+    "module": "ClockworkPathWeight.lean",
+    "legacy_sha256": "11db6324b151d7b63602d9ebf9fe482fe9388ed3e405bfe66c27d3d323ba2647",
+    "module_sha256": "51e87543465cf9a80bf5471ebe36d5bf1036f6e0c7f536cb101b94348658a5d6"
+  },
+  {
+    "module": "ClockworkPosteriorMacroBound.lean",
+    "legacy_sha256": "d0bfe4383cbe1a5949ccac30d6c99a5993605ebf4fd9c11f4441f6e45882e348",
+    "module_sha256": "9440e1c9c669039531d1b55c38908576cecba3769232e035d97f5ac99f28f5aa"
+  },
+  {
+    "module": "ClockworkGolden.lean",
+    "legacy_sha256": "e39b327568b08f85d00a2d78d689f894b1bdfec1828594d3a38f52afddae2b1a",
+    "module_sha256": "ca8de103dfcc02598f36ccac0e3c9d61222635bf818572505606bcedbe849ea4"
+  },
+  {
+    "module": "ClockworkPolygon.lean",
+    "legacy_sha256": "dd501662269fcfbe6bbb8710a04480e28a5d4c162f9c24a814e6c732a4a887f5",
+    "module_sha256": "a815c54d2aca5811b74858c0307a7c3bd17f153ae5abaa9fdc392b0610a9c5d5"
+  },
+  {
+    "module": "Solution.lean",
+    "legacy_sha256": "8183560f9e23163298013c9c886e4fabbef6b6176c289f2e1c05793583a4ae9b",
+    "module_sha256": "6d21afc76a4d96be7588e97750352fdc1ea5e9cffb0c8259d95b2b3305aa1a5d"
+  },
+  {
+    "module": "ClockworkLiteralRawInjection.lean",
+    "legacy_sha256": "b584197337d80d6834a8675f34a359864ff7e7a4f8fd93b10f727fa86ebcca3d",
+    "module_sha256": "da644cb95aad0608525f8fbae1cb0abd95a155a5d7d8010ba19f7ef57011e025"
+  },
+  {
+    "module": "ClockworkFullRecord.lean",
+    "legacy_sha256": "76ccf7ff7ef7f3455de39b8ba1883607d82ae613de2ffe99848032d768490143",
+    "module_sha256": "1e74bb8de43d7996e87081641886891b6478021da1f0baef7a86651cb2985238"
+  },
+  {
+    "module": "ClockworkLiteralProjection.lean",
+    "legacy_sha256": "8bb90cb7cded2b3394b2f0ccc6ccf2c7b74729d4e3a667304aa11ca3218c7aae",
+    "module_sha256": "1741b136b5683840542b1757a2bd032a25b04efabee5b04a579e52d4fcdb15f3"
+  },
+  {
+    "module": "ClockworkPosteriorTV.lean",
+    "legacy_sha256": "5617bf1b1fa9c5bed86b32a517e6f0a874e4f3d01db63e4929e7560ecb2c4853",
+    "module_sha256": "42b4dc2ebfc5c57488ef3fda4001a2f5b430c7e921cfcb8c4a7de0a12be1d28a"
+  },
+  {
+    "module": "ClockworkLiteralSelector.lean",
+    "legacy_sha256": "925c3ec9d688d859b09c7fffaac3e65a2bd1bcdc85a9f4a30a99a97291965171",
+    "module_sha256": "aaff7f2314704ea84b95afbcf4f6df196aa333dfb018e2f4248fbf0c05de5f15"
+  },
+  {
+    "module": "ClockworkExactRecordLower.lean",
+    "legacy_sha256": "6cd156b2af38413ad01c771d4438d3dcb3ec26ffacc4d8380e6c4b21664a67fe",
+    "module_sha256": "17fce24005883ecdb2ec0d22800de11a3cdaf9036a643e2d123633126c38b507"
+  },
+  {
+    "module": "ClockworkPosteriorPartition.lean",
+    "legacy_sha256": "369f0dc4d46ebda4f592514c4627e1b6f927b582cf6942cd65351b8dcde1dd53",
+    "module_sha256": "39a6072db3c8e4ea7b880b5ab17bad646bbf7788a00f1e9e6a15367818f7a364"
+  },
+  {
+    "module": "ClockworkPrefix.lean",
+    "legacy_sha256": "ce0899654917e99504dab3467d8294d713a5253a4c74a9903c4c675835a055f4",
+    "module_sha256": "791c25eee25ad7b3bb2fbf241416ab832528ee0535b866ee1469cdf0c6b2063d"
+  },
+  {
+    "module": "ClockworkTriangle.lean",
+    "legacy_sha256": "cfb545d8fde561e93e4f3faed7bca0b11a483e8773c7b833e8c1afaa2c5426ec",
+    "module_sha256": "80de29168c2e5d4b0dcce333059dec7e0534316d9e18cfcb2f6e959a4b5a9a26"
+  },
+  {
+    "module": "ClockworkAllCuts.lean",
+    "legacy_sha256": "0f38076eb4aec7b4b2e1e10c80feba0d0780ff2f82aa858a58d03b0595c5bccf",
+    "module_sha256": "4b7479179d7fcb5b0df9e3d03f9b582b52be6870cb2c1c29c2d97b2d3d22cfc5"
+  },
+  {
+    "module": "ClockworkNonnegativeCut.lean",
+    "legacy_sha256": "5773da24ea559e91b230da50ebbc2f9f427440f33a30ad9dd9276525f8affed7",
+    "module_sha256": "63943f9d72b97385b9540dc16fa400e449e2991984509834b01d011595202a1c"
+  },
+  {
+    "module": "ClockworkAffinity.lean",
+    "legacy_sha256": "f94ec4a838aa35c6549d178d32d0094c1e32621e2cd912be4021993c10d7ccc5",
+    "module_sha256": "5ff9955fc6f9b0b1b1b373dbeef30b6fb3b1d59975e3b0205dfb2b3ab5de5fb3"
+  },
+  {
+    "module": "ClockworkPosteriorSmallDrop.lean",
+    "legacy_sha256": "3beef850e926e24f54186751964c26906615b097fbb719727ccfb49de4270b57",
+    "module_sha256": "c2af6edcc104c9d6d4bbbf8adfbff7bff9465ccaab5195097af5ac8378f6f431"
+  },
+  {
+    "module": "ClockworkRawLower.lean",
+    "legacy_sha256": "d2e434a2914512e704d477ce825174b6f6fd2ae7333247fbcca825423cca6a76",
+    "module_sha256": "0fbc8499ea31a754bef7e7b5ffc94c44b53daa8db2f4fcef96c99ca6830570a0"
+  },
+  {
+    "module": "ClockworkTail.lean",
+    "legacy_sha256": "e5351223762fe02c3036c5349920cf98dd2c482383739a81f00eb94c41d87a16",
+    "module_sha256": "463690683a53c7fe1df86cb3ba798b594afa0a9c744e67f1b72c6c9d8a99e6da"
+  },
+  {
+    "module": "ClockworkRawSelector.lean",
+    "legacy_sha256": "2511913e2576e7ecf33ab49feaa860e3c599192dddde7097e5139ad693365ea9",
+    "module_sha256": "2d145218aae90f13fa702b94845986b2587cb295e3b478223a318c5f29d51e38"
+  },
+  {
+    "module": "ClockworkMacroPhysicalJoin.lean",
+    "legacy_sha256": "353ca3e6682d20d57407b491883f21dfd6fc61c0171954ca672e29caca8dfbac",
+    "module_sha256": "4e2d0bfcfce1a33463ef761ce01167b32d4ba81038688917b18e81740a808fa3"
+  },
+  {
+    "module": "ClockworkPosteriorTightFrame.lean",
+    "legacy_sha256": "61c31736734fe63c984aad8090fa74333c1e45ccf892ba5ee6f5d5018071acf4",
+    "module_sha256": "6f76311948032e166a5161f24eae24684c0635447137109b5925af0550760192"
+  },
+  {
+    "module": "ClockworkInstrumentValidation.lean",
+    "legacy_sha256": "f3e231e9b86322d1843bcc828e4b38cacc0bd08a84ae1b5723b17083ebda27ea",
+    "module_sha256": "c6ab335cd0cfb2653e3008e145c4ec142be73ff916cf79099f688c81a01e7fb3"
+  },
+  {
+    "module": "ClockworkLiteralRival.lean",
+    "legacy_sha256": "30d9a33e87f863b30c81d5fbc7836bd3adbae1ac74fd92f7e9c69f430d2b5ada",
+    "module_sha256": "237c8933ad572e16c0bee0b28f54cb34a4fe934ccafa6426061ab5b226a25b35"
+  },
+  {
+    "module": "ClockworkStationary.lean",
+    "legacy_sha256": "065894f52651f70a4babc35789e1bcb837fe7c65842ec017be0829e07529abb9",
+    "module_sha256": "0f262b047525cd74c9dda5d79930ad5812ae1e7bc9d3524ae62a8eeec122b10d"
+  },
+  {
+    "module": "ClockworkSelectorProjection.lean",
+    "legacy_sha256": "c91161eb5a2e310e5a94d20ea9f49bec31c4da408cf0ae0570df39909c529cdb",
+    "module_sha256": "3077ad0caa1e795f14565f10c1eb2acd49e6bcb678f07240aa28b2943898f9db"
+  },
+  {
+    "module": "Challenge.lean",
+    "legacy_sha256": "474759e9f6fee7d20696f562d96429322f983f6f2ec84bdbb02f1af53aaa46a4",
+    "module_sha256": "ced7086e0cfb62919dde10d646d005fb06bcbb52d6cb3f5d2962d3691da06553"
+  },
+  {
+    "module": "ClockworkPosterior.lean",
+    "legacy_sha256": "a8ed00e4b75f6727700db298636b56246cb08d2f599bfa3356d21de600257ba4",
+    "module_sha256": "af3864fb22fb066202d92b494cfc6a4258e3b7b07a011caa57660894ae111e8c",
+    "proof_only_module_repair": "Explicit finite-sum function, index universe and arguments; theorem statements unchanged."
+  },
+  {
+    "module": "ClockworkActualRepeat.lean",
+    "legacy_sha256": "065d7ceb2ca0c7cba4d5a16c284759e07182096ea3696cf088abc74d9b792f3a",
+    "module_sha256": "51bbfdd2739169693d36476f37dec11cc548e18f1c818228830c2d1298415c67"
+  },
+  {
+    "module": "ClockworkHeadline.lean",
+    "legacy_sha256": "59aaee017b817be1e011f0333bdc821c5954edea74ce3836b39bce905ecc714d",
+    "module_sha256": "9573671d30d3240989a956841b2bf1105784b83d34dca3abd44c34087a494381",
+    "pre_comparator_repair_module_sha256": "040a816647a6420e859adac38cb6b0a53765cead02e5ba74daf46ef8b78f4388",
+    "comparator_repair": "Existing definitions relocated into ClockworkStatement.lean; theorem statements and proof bodies unchanged."
+  },
+  {
+    "module": "ClockworkFiniteTVRate.lean",
+    "legacy_sha256": "06645fe475f7533e04e75af21ce45487d4a33b50ebec3bcad16fec4f2e5027e7",
+    "module_sha256": "54445a53881c0f1ed41a437488a6178f080e6bd5dfa706883a44d91294d9b667"
+  },
+  {
+    "module": "ClockworkFiniteKernel.lean",
+    "legacy_sha256": "891b9f10efd2519947a2f380ef40e66808fb7f30e9fc56b3b6eb5cd5dde1ba22",
+    "module_sha256": "8fe1ee1d907e23d589f64d3eb9cae7d4397314e3f5dae3ba40c86fb873a67f8f"
+  },
+  {
+    "module": "ClockworkArc.lean",
+    "legacy_sha256": "7908e56f21e8f37806bea20bed89e254d513bee9503a69d3c1111c194396d3cf",
+    "module_sha256": "3ae4dea35273c18c84ee78cde37f902eb23daac5bbdd2429bea33dfa1bde0a1c"
+  },
+  {
+    "module": "ClockworkInstrument.lean",
+    "legacy_sha256": "4999511139c0ca010c2018ec5372270b855f6d3445323ca4a2dcb5c0dd77b97a",
+    "module_sha256": "72ee43d224285f8531a72c912d6f1b5a1bf5c60db510bfcbd7104d752b149c7a",
+    "pre_comparator_repair_module_sha256": "f94cf481cc7aff51c2e90d324df4ce8578ee2b82220a06e556c9a234bf8ec555",
+    "comparator_repair": "Existing definitions relocated into ClockworkStatement.lean; theorem statements and proof bodies unchanged."
+  },
+  {
+    "module": "ClockworkFixedLowerRate.lean",
+    "legacy_sha256": "672b6fa8e03e69f89e9040cccc6a37d37a9430dc67b246f3c9a7d6882da20f63",
+    "module_sha256": "839ff87f8f2af487b40b702b200f19306d4b56ce444eb42f0b72f6005623ebf4"
+  },
+  {
+    "module": "ClockworkHeadlineBase.lean",
+    "legacy_sha256": "912a309b2df2eaea7637a5f3129227d5b28a109a61f55ace5ac4bda3aa1d107a",
+    "module_sha256": "a4a21c931c06e48f27fb787d0aa635f0a66a15cc59b11e3789469e7521ca0e95",
+    "pre_comparator_repair_module_sha256": "444519bf6652823d5940abac220fad40e883c7705821aa086502d6647bd2919f",
+    "comparator_repair": "Existing definitions relocated into ClockworkStatement.lean; theorem statements and proof bodies unchanged."
+  },
+  {
+    "module": "ClockworkLiteralSelectorNormalized.lean",
+    "legacy_sha256": "873281398d9ddc1ac424bdff5380418e6f1319566198165f5223ba23579cde8c",
+    "module_sha256": "c167cb8490c9dc685e8a9bf359377dba600cb0c77774d5cb71f4332ef7af28f9"
+  },
+  {
+    "module": "ClockworkCutMinor.lean",
+    "legacy_sha256": "f6cfc31c65f0fad4bf45fe71868b92293d47efd51f9df7b4fcc592d9bb0db0a4",
+    "module_sha256": "bf05a4bda1efe5144a702de6e0893e53201b5606e548ecf5a780971ff5bd47e2"
+  },
+  {
+    "module": "Clockwork.lean",
+    "legacy_sha256": "01b21d0229794b02f43f22212f276bdb1c4a5162285ba3f2062a124928807056",
+    "module_sha256": "89fa7914b1a087396ab386d15c3beeb32df70561af9c707664b561bad4f8af11"
+  },
+  {
+    "module": "ClockworkFixedUpper.lean",
+    "legacy_sha256": "dd8588097e713c5fce8e2a19fe353af97650d27e61dff4b6b7dbf4815a49a8d4",
+    "module_sha256": "7d033a286b238f5d80736cd1050935321c0287eb37ea10fb1733d1ffbfae2918",
+    "pre_comparator_repair_module_sha256": "0c9a522b44c8d7499c617aa06976bdeab10d704851bac953810c0b591c373934",
+    "comparator_repair": "Existing definitions relocated into ClockworkStatement.lean; theorem statements and proof bodies unchanged."
+  },
+  {
+    "module": "ClockworkBlockFlatten.lean",
+    "legacy_sha256": "f3cb7eb7c89cf2b2e54b5d63b87849b558e5fe69ac90c9070de142d03fcbeccd",
+    "module_sha256": "ad68a3f7c752db56d1c7bcb23827f6087824769b4eb5c96ea750bc13ea51f4c7"
+  },
+  {
+    "module": "ClockworkFixedActualLower.lean",
+    "legacy_sha256": "cb366e89f58e2f0a4d333a196a884d0dfeed4b06e61ab97447859043805001d0",
+    "module_sha256": "8c68ed9fda0e2bb02363a82644cf3b42960edd320c892cdcd28820291bc9f5f6"
+  },
+  {
+    "module": "ClockworkPosteriorMarked.lean",
+    "legacy_sha256": "04be2acc59c08cfe733d74ebb40bd46f0f10aa78a644f184900772ea398f786e",
+    "module_sha256": "8bb7d30d8e03d0f4dd7f476423ee41ceb1e09a3ecbb94c822093cec9bc769e11"
+  },
+  {
+    "module": "ClockworkCone.lean",
+    "legacy_sha256": "8e98876ff15436ce0295ae802053aac94cf8f2b77fc6f496e3568c187bd88c63",
+    "module_sha256": "4d6bcbce15ec5da371841b14618785a2775b3cc973f3c02070955b87692aa694"
+  },
+  {
+    "module": "ClockworkArcShell.lean",
+    "legacy_sha256": "08eafb93a1f1c31e06d9cd7302df8a77a0e51cbcf7be648b85325ec2902d131c",
+    "module_sha256": "b7c2208c05b771c5dff1576200783d40bc8450e72a062ac8944418403f3283f6"
+  },
+  {
+    "module": "ClockworkStatement.lean",
+    "legacy_sha256": null,
+    "module_sha256": "4bf3697d57d94225a671d23be2f838aeb17b689021468284b8dfa09a357c79d7",
+    "origin_note": "Shared definition prefix copied from the Challenge, same order, closing namespace added."
+  }
+]

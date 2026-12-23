@@ -1,0 +1,23 @@
+name = "clockwork"
+version = "0.1.0"
+defaultTargets = ["Clockwork", "Solution", "Verify"]
+moreLeanArgs = ["--trust=0", "-DwarningAsError=true", "-j1"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Clockwork"
+roots = ["ClockworkStatement", "ClockworkArc", "ClockworkShell", "ClockworkArcShell", "ClockworkPosterior", "ClockworkPolygon", "ClockworkExactUpper", "ClockworkFixedUpper", "ClockworkPosteriorObservable", "ClockworkPathWeight", "ClockworkPosteriorPartition", "ClockworkArcRow", "ClockworkPosteriorSmallDrop", "ClockworkPosteriorTV", "ClockworkPosteriorMarked", "ClockworkPosteriorMacroBound", "ClockworkPosteriorTightFrame", "ClockworkPosteriorLiteralBound", "ClockworkDoob", "ClockworkMarkedWeightJoin", "ClockworkLiteralSelector", "ClockworkLiteralSelectorNormalized", "ClockworkMacroPhysicalJoin", "ClockworkRawSelector", "ClockworkLiteralRival", "ClockworkRawLower", "ClockworkStationary", "ClockworkExactRecordLower", "ClockworkCutRank", "ClockworkCutMinor", "ClockworkRankLower", "ClockworkCone", "ClockworkTriangle", "ClockworkNonnegativeCut", "ClockworkAllCuts", "ClockworkPhysical", "ClockworkInstrument", "ClockworkInstrumentValidation", "ClockworkGolden", "ClockworkHeadlineBase", "ClockworkHeadlinePhysical", "ClockworkPrefix", "ClockworkBlockFlatten", "ClockworkLiteralRawInjection", "ClockworkAffinity", "ClockworkGroupedAffinity", "ClockworkSelectorProjection", "ClockworkLiteralProjection", "ClockworkLiteralRawGap", "ClockworkActualRepeat", "ClockworkTail", "ClockworkFullRecord", "ClockworkFiniteKernel", "ClockworkFixedLowerRate", "ClockworkFiniteTVRate", "ClockworkFixedActualLower", "ClockworkHeadline", "Clockwork"]
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Verify"
+
+[[lean_lib]]
+name = "Challenge"
+moreLeanArgs = ["-DwarningAsError=false"]

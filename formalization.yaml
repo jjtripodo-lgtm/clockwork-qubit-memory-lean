@@ -1,0 +1,68 @@
+version: "v0.4"
+project:
+  name: "Every cut has rank three, but memory grows"
+  description: >-
+    A single fixed stationary qubit instrument with two rotation outcomes and twelve-by-twelve reset outcomes has ordinary and nonnegative rank exactly three at every internal chronological cut. Nevertheless its exact classical width with a free deterministic clock has order N^(1/3), and for every fixed whole-record total variation error epsilon in (0,1), the optimal clocked width has order (log(N+2))^(1/3). The lower bounds apply to arbitrary time-dependent finite stochastic competitors; all 146 emitted symbols are observed. The physical instrument is also checked using explicit Kraus operators, trace preservation, stationarity and record equality.
+  authors:
+    - name: "John Tripodo"
+      github: "jjtripodo-lgtm"
+  responsible_maintainers:
+    - name: "John Tripodo"
+      github: "jjtripodo-lgtm"
+  license: "Apache-2.0"
+classification:
+  arxiv: ["quant-ph", "math.PR"]
+  msc2020: ["81P45", "60J10", "94A15", "15A23"]
+sources:
+  - title: "Every cut has rank three, but memory grows: Sharp classical simulation of a stationary qubit record"
+    authors: ["John Tripodo"]
+    type: "paper"
+    relationship: "formalizes"
+    note: "The physical construction and Theorem 1 for the explicit q=1/2, alpha=(sqrt(5)-1)/2 source. The general bounded-type angle inequalities are proved separately in the solution library."
+  - title: "Quantum learning of classical stochastic processes: the completely positive realization problem"
+    id: "arXiv:1412.3634"
+    authors: ["Alex Monràs", "Andreas Winter"]
+    relationship: "background"
+    note: "Rotating quantum processes without a finite homogeneous positive realization; not the asserted free-clock growing-horizon rates."
+  - title: "Quantum theory in finite dimension cannot explain every general process with finite memory"
+    id: "arXiv:2209.11225"
+    authors: ["Marco Fanizza", "Josep Lumbreras", "Andreas Winter"]
+    relationship: "background"
+    note: "Homogeneous positive realization obstructions and a varying-angle depolarized family lower bound."
+  - title: "Expressive power of tensor-network factorizations for probabilistic modeling, with applications from quantum machine learning"
+    id: "arXiv:1907.03741"
+    authors: ["Ivan Glasser", "Ryan Sweke", "Nicola Pancotti", "Jens Eisert", "J. Ignacio Cirac"]
+    relationship: "background"
+related_formalizations: []
+status:
+  scope: "The literal physical instrument and all three principal conclusions of Theorem 1 for one fixed source. Homogeneous width extension is not a compared theorem."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: "agent"
+      models: []
+      framework: "AI-assisted research and Lean formalization"
+      tool_setup: "Lean 4.36.0 with pinned Mathlib"
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "managed cloud workspace"
+  notes: "AI systems assisted mathematical derivation, formalization, manuscript preparation, and independent mathematical and kernel checks under human direction."
+fidelity:
+  divergences: "The theorem expresses sharp orders as existential positive constants for cubic width inequalities and universal lower bounds. The instrument has the explicit golden-ratio angle and q=1/2. A separate homogeneous-width proposition is written-only."
+review:
+  status: "AI independent statement and kernel replay; protected Comparator accepted both endpoints with the default Lean kernel. Direct independent con-ron (verified mode) and NanoDa replays accepted the exact full Comparator export; protected registry verification and review remain pending. No complete human proof review is claimed."
+  reviewers: []
+alignment:
+  namespace: "ClockworkHeadline"
+  statements:
+    - source: "Physical instrument and stationarity"
+      lean: "ClockworkHeadline.physical_record"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 1, three principal conclusions for the explicit source"
+      lean: "ClockworkHeadline.sharp_clocked_memory"
+      module: "Solution"
+      status: "proved"

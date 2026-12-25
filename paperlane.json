@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "papers": [
+    {
+      "source": "hexagon",
+      "id": "2612.06401",
+      "version": 1,
+      "scope": "The fixed stationary qubit source with q = 1/2 and the golden-ratio angle. Proposition 1 on homogeneous width is written only. These endpoints do not cover the general bounded-type extension.",
+      "results": [
+        {
+          "label": "Theorem 1 (source construction)",
+          "declaration": "ClockworkHeadline.physical_record",
+          "source_path": "ClockworkHeadlinePhysical.lean",
+          "source_line": 13,
+          "note": "Supporting physical realization and record formula for the instrument used in Theorem 1."
+        },
+        {
+          "label": "Theorem 1 (three conclusions)",
+          "declaration": "ClockworkHeadline.sharp_clocked_memory",
+          "source_path": "ClockworkHeadline.lean",
+          "source_line": 42,
+          "note": "Ordinary and nonnegative cut ranks, exact clocked width and fixed-error clocked width for the same source."
+        }
+      ]
+    }
+  ]
+}
